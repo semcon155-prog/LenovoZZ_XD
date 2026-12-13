@@ -1,0 +1,6 @@
+{
+  "name": "TAGWAT AI SOFT",
+  "description": "Imagine It. Prompt It. Create It. An all-in-one AI creative studio for videos, images, prompts, stories, scripts, characters, and YouTube content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
